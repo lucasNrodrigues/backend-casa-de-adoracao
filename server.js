@@ -11,9 +11,6 @@ const path = require('path');     // IMPORTAÇÃO NOVA
 const fs = require('fs');
 
 
-
-const genAI = new GoogleGenerativeAI('AIzaSyBoXfntd1DZHrmIHpXiYyZIiiWf4xw6oks'); 
-
 const app = express();
 app.use(cors());
 app.use(express.json());
